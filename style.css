@@ -1,0 +1,111 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Cormorant", serif;
+}
+.hero{
+    width: 100%;
+}
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 24px;
+  
+}
+.nav-links{
+    display:flex;
+    gap: 30px;
+    list-style: none;
+    text-transform: uppercase;
+}
+.nav-links a{
+    text-decoration: none;
+    color: #000;
+    font-weight: 700;
+    font-size: 16px;
+}
+.nav-links a:hover{
+    color: rgb(11, 122, 248);
+    font-size: 2em;
+}
+.logo{
+    font-size: 50px;
+    font-weight: 900;
+    font-family: "Dancing Script", cursive;
+}
+.btn{
+    padding: 12px 24px;
+    background-color: black;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    border-radius: 25px;
+      text-transform: uppercase;
+}
+.btn:hover{
+    background-color: rgb(11, 122, 248);
+}
+.hero-container {
+  background-image: url(img/hero.avif);
+   background-position: center;
+   background-size: cover;
+    height: 80vh;
+    width: 90%;
+    border-radius: 50px;
+    margin-left: 50px;
+}
+.hero-text{
+  text-align: left;
+  padding: 100px;
+}
+.hero-text h3{
+    font-family: "Dancing Script", cursive;
+    font-size: 2em;
+   
+
+}
+.hero-text h1{
+    font-size: 4em;
+    font-weight: 700;
+}
+.hero-text .btn{
+    background-color: rgb(11, 122, 248);
+}
+.hero-text .btn:hover{
+    background-color: black;
+}
+.destination{
+    text-align: center;
+    margin: 30px;
+}
+.destination h2{
+    font-size: 4em;
+    font-weight: 700;
+    font-family: "Dancing Script", cursive;
+    color: rgb(11, 122, 248);
+}
+.box{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    margin: 15px;
+   
+}
+.destination-box {
+    flex: 1;
+    min-width: 0;
+}
+.info{
+    position: relative;
+    padding: 10px;
+}
+.destination-box img{
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 25px;
+     
+}
